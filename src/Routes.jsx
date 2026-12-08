@@ -15,3 +15,31 @@
      Start uden layoutet. I opgave 2.2 pakker I hver side ind i layoutet,
      og i opgave 3.3 bliver det til én layout-route med <Outlet />.
    - Backoffice må kun vises, når man er logget ind (ProtectedRoute, opgave 4.4). */
+import { createBrowserRouter} from "react-router-dom"
+
+
+
+
+
+  export const routes = createBrowserRouter([
+    { path: "/login", element: <h1>Login</h1> },
+
+    { path: "/",
+      index:true,
+      element: <h1>Navigate</h1> },
+
+    { path: "/backoffice", element: <h1>Backoffice</h1> },
+
+    { path: "/backoffice/blogs", element: <h1>Blogs</h1> },
+
+    { path: "/backoffice/reviews", element: <h1> Rewiews</h1> },
+
+    { path: "/backoffice/messages", element: <h1> Messages</h1> },
+
+    { path: "/backoffice/users", element: <h1>Users</h1> },
+
+    { path: "/404", element: <h1>404 - Page not found</h1> },
+  ]);
+
+
+
