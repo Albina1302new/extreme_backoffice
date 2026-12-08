@@ -39,10 +39,10 @@ Design: se Figma-linket i [README.md](README.md).
 
 - [x] 1.1 Klon jeres repo, kør `npm install` og `npm run dev`. Siden viser "Xtreme Fitness backoffice".
 - [x] 1.2 Tilføj jeres underviser som collaborator på jeres repo på GitHub: **Settings** → **Collaborators** → **Add people** → skriv `AnneLundM` → **Add**.
-- [ ] 1.3 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
-- [ ] 1.4 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
-- [ ] 1.5 Første commit og push.
-- [ ] 1.6 Test API'et i Postman, før I koder mod det. Importér `[mcd]/postman/postman_collection.json` fra API-mappen.
+- [x] 1.3 Start API'et på `http://localhost:3042`, og tjek at http://localhost:3042/blogs giver data i browseren.
+- [x] 1.4 Kig i `styles/base/variables.css`, og find farverne og fontene fra Figma.
+- [x] 1.5 Første commit og push.
+- [x] 1.6 Test API'et i Postman, før I koder mod det. Importér `[mcd]/postman/postman_collection.json` fra API-mappen.
   Prøv GET `/blogs`, GET `/blog/:id` (med et rigtigt og et forkert id) og POST `/auth/signin` (med rigtig og forkert adgangskode).
   Læg mærke til statuskoden (200, 400, 401, 404) og til `status`, `message` og `data` i svaret.
 
