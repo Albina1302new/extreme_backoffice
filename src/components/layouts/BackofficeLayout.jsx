@@ -12,3 +12,18 @@
    Styling er klar i backofficeLayout.module.css:
      import styles from "./backofficeLayout.module.css";
    Klasser: layout, main, content */
+import styles from "./backofficeLayout.module.css"
+
+export default function BackofficeLayout ({children}){
+  return (
+    <div className={styles.layout}>
+      <h2>Sidebar</h2>
+
+      <div className={styles.main}>
+        <h2>Topbar</h2>
+
+        <main className={styles.content}>{children}</main>
+      </div>
+    </div>
+  );
+}
