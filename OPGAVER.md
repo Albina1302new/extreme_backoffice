@@ -52,13 +52,13 @@ Byg udefra og ind: først adresserne, så rammen og til sidst det, der skal sidd
 Alt, I bygger, sætter I ind på sin rigtige plads med det samme, så I kan se det i browseren.
 De små komponenter bygger I først, når en side skal bruge dem.
 
-- [ ] 2.1 `Routes.jsx`: alle adresserne med tomme sider (bare en overskrift på hver). Erstat `<h1>` i `main.jsx` med jeres routing.
+- [x] 2.1 `Routes.jsx`: alle adresserne med tomme sider (bare en overskrift på hver). Erstat `<h1>` i `main.jsx` med jeres routing.
   Tjek, at fx `/backoffice/blogs` viser den rigtige overskrift.
-  - [ ] Commit og push med en sigende besked
-- [ ] 2.2 `BackofficeLayout`: rammen (CSS grid) med en tom plads til Sidebar, en tom plads til Topbar og siden i midten (`{children}`).
+  - [x] Commit og push med en sigende besked
+- [x] 2.2 `BackofficeLayout`: rammen (CSS grid) med en tom plads til Sidebar, en tom plads til Topbar og siden i midten (`{children}`).
   Pak hver backoffice-side ind i layoutet i jeres ruter, fx `<BackofficeLayout><Blogs /></BackofficeLayout>`.
   Nu står hver side i midten af rammen. Login og 404 ligger uden for layoutet.
-  - [ ] Commit og push med en sigende besked
+  - [x] Commit og push med en sigende besked
 - [ ] 2.3 `Sidebar` med logo og menupunkter (array + `map()`) og `NavLink`, aktivt punkt markeret. Saml menuens ikoner i `icons.js`.
   Sæt Sidebar ind på sin plads i layoutet.
   - [ ] Commit og push med en sigende besked
