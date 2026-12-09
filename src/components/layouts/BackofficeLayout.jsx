@@ -13,11 +13,12 @@
      import styles from "./backofficeLayout.module.css";
    Klasser: layout, main, content */
 import styles from "./backofficeLayout.module.css"
+import { Sidebar } from "../navigation/Sidebar";
 
 export default function BackofficeLayout ({children}){
   return (
     <div className={styles.layout}>
-      <h2>Sidebar</h2>
+      <Sidebar/>
 
       <div className={styles.main}>
         <h2>Topbar</h2>

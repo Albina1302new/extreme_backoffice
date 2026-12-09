@@ -59,7 +59,7 @@ De små komponenter bygger I først, når en side skal bruge dem.
   Pak hver backoffice-side ind i layoutet i jeres ruter, fx `<BackofficeLayout><Blogs /></BackofficeLayout>`.
   Nu står hver side i midten af rammen. Login og 404 ligger uden for layoutet.
   - [x] Commit og push med en sigende besked
-- [ ] 2.3 `Sidebar` med logo og menupunkter (array + `map()`) og `NavLink`, aktivt punkt markeret. Saml menuens ikoner i `icons.js`.
+- [x] 2.3 `Sidebar` med logo og menupunkter (array + `map()`) og `NavLink`, aktivt punkt markeret. Saml menuens ikoner i `icons.js`.
   Sæt Sidebar ind på sin plads i layoutet.
   - [ ] Commit og push med en sigende besked
 - [ ] 2.4 `Topbar` med brødkrumme ud fra adressen (`useLocation`). Sæt den ind øverst i layoutet.

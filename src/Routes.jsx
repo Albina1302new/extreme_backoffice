@@ -19,9 +19,6 @@ import { createBrowserRouter} from "react-router-dom"
 import BackofficeLayout from "./components/layouts/BackofficeLayout"
 
 
-
-
-
   export const routes = createBrowserRouter([
     { path: "/login", element: <h1>Login</h1> },
 
@@ -59,8 +56,7 @@ import BackofficeLayout from "./components/layouts/BackofficeLayout"
       </BackofficeLayout>
      },
 
-    { path: "/404", element: 
-      
+    { path: "*", element: 
     <h1>404 - Page not found</h1> },
   ]);
 
