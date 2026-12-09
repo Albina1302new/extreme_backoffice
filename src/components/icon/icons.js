@@ -8,3 +8,9 @@
    - Importér dem andre steder fra denne fil, fx:
        import { InboxIcon } from "../icon/icons";
    - Fordel: Vil I skifte et ikon, retter I det kun her. */
+
+export { BsGrid as DashboardIcon } from "react-icons/bs";
+export { FaRegFileAlt as BlogIcon } from "react-icons/fa";
+export { LuMail as MessageIcon } from "react-icons/lu";
+export { BsStar as ReviewIcon } from "react-icons/bs";
+export { LuUsers as UsersIcon } from "react-icons/lu";

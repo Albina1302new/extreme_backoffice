@@ -16,7 +16,7 @@ import logo from "/logo.png";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <img src={logo} alt="Xtreme Fitness" />
+   
     <RouterProvider router={routes} />
   </StrictMode>,
 );
