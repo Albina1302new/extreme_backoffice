@@ -14,6 +14,7 @@
    Klasser: layout, main, content */
 import styles from "./backofficeLayout.module.css"
 import { Sidebar } from "../navigation/Sidebar";
+import { Topbar } from "../navigation/Topbar";
 
 export default function BackofficeLayout ({children}){
   return (
@@ -21,7 +22,7 @@ export default function BackofficeLayout ({children}){
       <Sidebar/>
 
       <div className={styles.main}>
-        <h2>Topbar</h2>
+        <Topbar/>
 
         <main className={styles.content}>{children}</main>
       </div>

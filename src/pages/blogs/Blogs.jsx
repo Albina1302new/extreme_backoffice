@@ -15,3 +15,24 @@
    Klasser: toolbar, noResults, tabs, tab, activeTab, person, avatar
    Globale klasser (styles/table.css): table-card, table, thumb, title, actions, clamp.
    Desuden: muted (grå tekst) og visually-hidden (tekst kun til skærmlæsere). */
+
+import { useFetch } from "../../hooks/useFetch";
+import styles from "../listPage.module.css";
+
+const Blogs = () => {
+  const { blogs, error,loading } = useFetch();
+
+  if(loading) {
+    return <p>Loading</p>
+  }
+
+  return <section className={styles.toolbar}>
+    {error && <p>{error}</p>}
+
+    <ul>
+      {blogs.map(blog => <li key={blog._id}>{blog.title}</li>)}
+    </ul>
+  </section>;
+};
+
+export default Blogs
