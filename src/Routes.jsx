@@ -17,6 +17,7 @@
    - Backoffice må kun vises, når man er logget ind (ProtectedRoute, opgave 4.4). */
 import { createBrowserRouter} from "react-router-dom"
 import BackofficeLayout from "./components/layouts/BackofficeLayout"
+import Blogs from "./pages/blogs/Blogs.jsx"
 
 
   export const routes = createBrowserRouter([
@@ -34,7 +35,7 @@ import BackofficeLayout from "./components/layouts/BackofficeLayout"
 
     { path: "/backoffice/blogs", element:
       <BackofficeLayout>
-        <h1>Blogs</h1>
+        <Blogs/>
       </BackofficeLayout>
        },
 

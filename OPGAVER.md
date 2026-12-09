@@ -61,7 +61,7 @@ De små komponenter bygger I først, når en side skal bruge dem.
   - [x] Commit og push med en sigende besked
 - [x] 2.3 `Sidebar` med logo og menupunkter (array + `map()`) og `NavLink`, aktivt punkt markeret. Saml menuens ikoner i `icons.js`.
   Sæt Sidebar ind på sin plads i layoutet.
-  - [ ] Commit og push med en sigende besked
+  - [x] Commit og push med en sigende besked
 - [ ] 2.4 `Topbar` med brødkrumme ud fra adressen (`useLocation`). Sæt den ind øverst i layoutet.
   Brugerens navn og "Log ud" kommer i opgave 4.5.
   - [ ] Commit og push med en sigende besked
