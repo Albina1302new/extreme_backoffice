@@ -38,7 +38,7 @@ export const routes = createBrowserRouter([
         path: "blogs",
         element: <Blogs />,
         loader: blogsLoader,
-        errorElement: <p>Fejl</p>,
+        errorElement: <Error/>,
       },
       { path: "reviews", element: <Reviews /> },
       { path: "messages", element: <h1>Beskeder</h1> },
