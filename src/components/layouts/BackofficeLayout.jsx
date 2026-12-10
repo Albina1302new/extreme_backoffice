@@ -12,11 +12,12 @@
    Styling er klar i backofficeLayout.module.css:
      import styles from "./backofficeLayout.module.css";
    Klasser: layout, main, content */
+import { Outlet } from "react-router-dom";
 import styles from "./backofficeLayout.module.css"
 import { Sidebar } from "../navigation/Sidebar";
 import { Topbar } from "../navigation/Topbar";
 
-export default function BackofficeLayout ({children}){
+export const BackofficeLayout = () => {
   return (
     <div className={styles.layout}>
       <Sidebar/>
@@ -24,7 +25,12 @@ export default function BackofficeLayout ({children}){
       <div className={styles.main}>
         <Topbar/>
 
-        <main className={styles.content}>{children}</main>
+        <main className={styles.content}>
+          
+          
+          <Outlet/>
+
+        </main>
       </div>
     </div>
   );

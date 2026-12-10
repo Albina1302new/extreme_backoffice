@@ -6,35 +6,34 @@
 import { useState, useEffect } from "react";
 import { serverPath } from "../settings";
 
-export const useFetch = () => {
-  const [blogs, setBlogs] = useState([]);
-  const [error, setError] = useState('');
+export const useFetch = (endpoint) => {
+  const [data, setData] = useState([]);
+  const [error, setError] = useState("");
   const [loading, setLoading] = useState(true);
 
-  const fetchBlogs = async () => {
-   
+  const fetchData = async () => {
+    setError("");
+
     try {
-      const response = await fetch(`${serverPath}/blogs`);
-      
+      const response = await fetch(`${serverPath}/${endpoint}`);
+
+      if (!response.ok) {
+        throw new Error(`Fejl: ${response.status}`);
+      }
+
       const result = await response.json();
-      
 
-      if (!response.ok){
-        throw new Error;
-     }
-
-      setBlogs(result.data);///
+      setData(result.data);
     } catch (err) {
-      setError(error.message);
-    }finally{
-      setLoading(false)
-
+      setError(err.message);
+    } finally {
+      setLoading(false);
     }
   };
 
   useEffect(() => {
-    fetchBlogs();
+    fetchData();
   }, []);
 
-  return { blogs };
+  return { data, error, loading };
 };

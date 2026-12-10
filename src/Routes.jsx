@@ -15,51 +15,36 @@
      Start uden layoutet. I opgave 2.2 pakker I hver side ind i layoutet,
      og i opgave 3.3 bliver det til én layout-route med <Outlet />.
    - Backoffice må kun vises, når man er logget ind (ProtectedRoute, opgave 4.4). */
-import { createBrowserRouter} from "react-router-dom"
-import BackofficeLayout from "./components/layouts/BackofficeLayout"
-import Blogs from "./pages/blogs/Blogs.jsx"
+import { createBrowserRouter } from "react-router-dom";
+import { BackofficeLayout } from "./components/layouts/BackofficeLayout";
+import Overview from "./pages/overview/Overview.jsx";
 
+import Reviews from "./pages/reviews/Reviews.jsx";
+import { blogsLoader } from "./loaders/DataLoaders.jsx";
+import Blogs from "./pages/blogs/Blogs.jsx";
 
-  export const routes = createBrowserRouter([
-    { path: "/login", element: <h1>Login</h1> },
+export const routes = createBrowserRouter([
+  { path: "/login", element: <h1>Login</h1> },
 
-    { path: "/",
-      index:true,
-      element: <h1>Navigate</h1> },
+  { path: "/", index: true, element: <h1>Navigate</h1> },
 
-    { path: "/backoffice", element: 
-      <BackofficeLayout>
-        <h1>Oversigt</h1> 
-      </BackofficeLayout>
-     },
-
-    { path: "/backoffice/blogs", element:
-      <BackofficeLayout>
-        <Blogs/>
-      </BackofficeLayout>
-       },
-
-    { path: "/backoffice/reviews", element: 
-     <BackofficeLayout>
-       <h1> Rewiews</h1> 
-      </BackofficeLayout>
+  {
+    path: "/backoffice",
+    element: <BackofficeLayout />,
+    hydrateFallbackElement: <p>Loader..</p>,
+    children: [
+      { index: true, element: <Overview /> },
+      {
+        path: "blogs",
+        element: <Blogs />,
+        loader: blogsLoader,
+        errorElement: <p>Fejl</p>,
       },
+      { path: "reviews", element: <Reviews /> },
+      { path: "messages", element: <h1>Beskeder</h1> },
+      { path: "users", element: <h1>Brugere</h1> },
+    ],
+  },
 
-    { path: "/backoffice/messages", element:
-      <BackofficeLayout>
-        <h1> Messages</h1> 
-      </BackofficeLayout>
-      },
-
-    { path: "/backoffice/users", element: 
-      <BackofficeLayout>
-        <h1>Users</h1> 
-      </BackofficeLayout>
-     },
-
-    { path: "*", element: 
-    <h1>404 - Page not found</h1> },
-  ]);
-
-
-
+  { path: "*", element: <h1>404 - Page not found</h1> },
+]);
