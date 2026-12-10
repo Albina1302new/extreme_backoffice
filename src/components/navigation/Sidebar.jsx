@@ -11,6 +11,7 @@
      import styles from "./sidebar.module.css";
    Klasser: sidebar, brand, logo, brandText, nav, section, sectionTitle, link, icon, active
    <ul> inde i .section styles automatisk. */
+
 import styles from "./sidebar.module.css"
 import { NavLink } from "react-router-dom"
 import logo from "/logo.png"
@@ -48,7 +49,7 @@ export const Sidebar = () => {
               <li key={link.path}>
                 <NavLink
                   to={link.path}
-                  end={link.path === "/backoffice"}
+                  end={link.path == "/backoffice"}
                   className={({ isActive }) =>
                     isActive ? `${styles.link} ${styles.active}` : styles.link
                   }
