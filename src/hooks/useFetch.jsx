@@ -9,10 +9,10 @@ import { serverPath } from "../settings";
 export const useFetch = () => {
   const [blogs, setBlogs] = useState([]);
   const [error, setError] = useState('');
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
 
   const fetchBlogs = async () => {
-    setLoading(true)
+   
     try {
       const response = await fetch(`${serverPath}/blogs`);
       

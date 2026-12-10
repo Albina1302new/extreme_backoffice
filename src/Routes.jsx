@@ -29,7 +29,7 @@ import Blogs from "./pages/blogs/Blogs.jsx"
 
     { path: "/backoffice", element: 
       <BackofficeLayout>
-        <h1>Backoffice</h1> 
+        <h1>Oversigt</h1> 
       </BackofficeLayout>
      },
 
