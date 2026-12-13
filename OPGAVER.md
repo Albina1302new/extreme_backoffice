@@ -65,9 +65,9 @@ De små komponenter bygger I først, når en side skal bruge dem.
 - [x] 2.4 `Topbar` med brødkrumme ud fra adressen (`useLocation`). Sæt den ind øverst i layoutet.
   Brugerens navn og "Log ud" kommer i opgave 4.5.
   - [x] Commit og push med en sigende besked
-- [ ] 2.5 `Button` med primary og outline og `to`-proppen (knappen bliver et `<Link>`). Brug den med det samme på `404.jsx`:
+- [x] 2.5 `Button` med primary og outline og `to`-proppen (knappen bliver et `<Link>`). Brug den med det samme på `404.jsx`:
   en knap tilbage til oversigten. Prøv en adresse, der ikke findes. De andre varianter tilføjer I, når en side skal bruge dem.
-  - [ ] Commit og push med en sigende besked
+  - [x] Commit og push med en sigende besked
 - [ ] 2.6 `PageHeader` øverst på hver side med titel og undertekst. Sæt en "Opret ny"-knap (Button) i den, hvor Figma har en.
   Knappen må gerne pege på opret-siden, selvom den stadig er tom.
   - [ ] Commit og push med en sigende besked
