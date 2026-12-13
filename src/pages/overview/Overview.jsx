@@ -12,11 +12,12 @@
    Klasser: stats, statCard, card, statIcon, statValue, statLink, columns, list
    Global klasse: muted (grå tekst). <h2> i .card og <li> i .list styles automatisk. */
 
+import { PageHeader } from "../../components/pageHeader/PageHeader";
 
 const Overview = () => {
   return (
     <section>
-      <h2>Oversigt</h2>
+      <PageHeader title="Oversigt" subtitle="Velkommen tilbage, admin" />
     </section>
   );
 };

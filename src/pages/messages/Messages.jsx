@@ -12,3 +12,18 @@
    Klasser: toolbar, noResults, tabs, tab, activeTab, person, avatar
    Globale klasser (styles/table.css): table-card, table, thumb, title, actions, clamp.
    Desuden: muted (grå tekst) og visually-hidden (tekst kun til skærmlæsere). */
+
+import { PageHeader } from "../../components/pageHeader/PageHeader";
+
+const Messages  = () => {
+  return (
+    <section>
+      <PageHeader
+        title="Besked"
+        subtitle="Henvendelser fra kontaktformularen på hjemmesiden"
+      />
+    </section>
+  );
+}
+
+export default Messages;

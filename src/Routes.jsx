@@ -23,6 +23,8 @@ import Reviews from "./pages/reviews/Reviews.jsx";
 import { blogsLoader } from "./loaders/DataLoaders.jsx";
 import Blogs from "./pages/blogs/Blogs.jsx";
 import NotFound from "./pages/404.jsx";
+import Messages from "./pages/messages/Messages.jsx";
+import Users from "./pages/users/Users.jsx";
 
 export const routes = createBrowserRouter([
   { path: "/login", element: <h1>Login</h1> },
@@ -42,8 +44,8 @@ export const routes = createBrowserRouter([
         errorElement: <p>Fejl</p>,
       },
       { path: "reviews", element: <Reviews /> },
-      { path: "messages", element: <h1>Beskeder</h1> },
-      { path: "users", element: <h1>Brugere</h1> },
+      { path: "messages", element: <Messages/> },
+      { path: "users", element: <Users/> },
       { path: "*", element: <NotFound /> },
     ],
   },
