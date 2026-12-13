@@ -18,6 +18,8 @@
 
 import { useLoaderData } from "react-router-dom";
 import styles from "../listPage.module.css";
+import { PageHeader } from "../../components/pageHeader/PageHeader";
+import { Button } from "../../components/button/Button";
 
 const Blogs = () => {
   /*  const { data, error,loading } = useFetch('blogs'); */
@@ -25,12 +27,22 @@ const Blogs = () => {
   console.log(blogs)
 
   return (
-    <section className={styles.toolbar}>
-      <ul>
-        {blogs.map((blog) => (
-          <li key={blog._id}>{blog.title}</li>
-        ))}
-      </ul>
+    <section>
+      <PageHeader
+        title="Blogs"
+        subtitle="Opret, ret og slet blogindlæg på hjemmesiden"
+      >
+        <Button to="/backoffice/blogs/create" variant="primary">
+          + Opret blogindlæg
+        </Button>
+      </PageHeader>
+      <div className={styles.toolbar}>
+        <ul>
+          {blogs.map((blog) => (
+            <li key={blog._id}>{blog.title}</li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 };

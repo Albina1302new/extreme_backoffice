@@ -15,3 +15,32 @@
      import styles from "./pageHeader.module.css";
    Klasser: header, titleGroup, back, subtitle
    <h1> inde i .header styles automatisk. */
+
+   import { Link } from "react-router-dom";
+   import styles from "./pageHeader.module.css";
+
+   export const PageHeader = ({
+     title,
+     subtitle,
+     children,
+     backTo,
+     backText = "Tilbage",
+   }) => {
+     return (
+       <header className={styles.header}>
+         <div className={styles.titleGroup}>
+           {backTo && (
+             <Link to={backTo} className={styles.back}>
+               {backText}
+             </Link>
+           )}
+
+           <h1>{title}</h1>
+
+           {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
+         </div>
+
+         {children}
+       </header>
+     );
+   };
